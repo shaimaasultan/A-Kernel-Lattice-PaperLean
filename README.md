@@ -5,13 +5,13 @@ Lean 4 (`v4.14.0` + Mathlib) formalization project for:
 > **A Kernel–Lattice Criterion Equivalent to the Riemann Hypothesis**  
 > Shaimaa Said Soltan
 
-**Status**: **95 / 95** formal items closed (41 Lemmas, 14 Corollaries, 36 Theorems, 3 Propositions, 1 Definition) with **0 `sorry`** in the active proof files, plus an isolated [`ZetaLeanBridge/`](./ZetaLeanBridge/README.md) reference folder.
+**Status**: **95 / 95** formal items closed (41 Lemmas, 14 Corollaries, 36 Theorems, 3 Propositions, 1 Definition) with **0 `sorry`** in the active proof files, plus an isolated [`PaperLean/ZetaLeanBridge/`](./PaperLean/ZetaLeanBridge/README.md) reference folder.
 
 ## Dependency Graph Preview
 
-![PaperLean Dependency Graph](./docs/dependency_graph.png)
+![PaperLean Dependency Graph](./PaperLean/docs/dependency_graph.png)
 
-Open the interactive offline explorer locally: [`dependency_graph.html`](./dependency_graph.html) (100% offline, zero external scripts).
+Open the interactive offline explorer locally: [`PaperLean/dependency_graph.html`](./PaperLean/dependency_graph.html) (100% offline, zero external scripts).
 
 ## Repository Layout
 
@@ -50,28 +50,28 @@ PaperLean/
 ## Checklists & Navigation
 
 ### By Category
-- [Master Checklist (`checklist.md`)](./checklist.md)
-- [Lemmas (`checklists/lemmas_checklist.md`)](./checklists/lemmas_checklist.md) — **41 / 41**
-- [Corollaries (`checklists/corollaries_checklist.md`)](./checklists/corollaries_checklist.md) — **14 / 14**
-- [Theorems (`checklists/theorems_checklist.md`)](./checklists/theorems_checklist.md) — **36 / 36**
-- [Supporting Definitions & Propositions (`checklists/supporting_checklist.md`)](./checklists/supporting_checklist.md) — **4 / 4**
+- [Master Checklist (`PaperLean/checklist.md`)](./PaperLean/checklist.md)
+- [Lemmas (`PaperLean/checklists/lemmas_checklist.md`)](./PaperLean/checklists/lemmas_checklist.md) — **41 / 41**
+- [Corollaries (`PaperLean/checklists/corollaries_checklist.md`)](./PaperLean/checklists/corollaries_checklist.md) — **14 / 14**
+- [Theorems (`PaperLean/checklists/theorems_checklist.md`)](./PaperLean/checklists/theorems_checklist.md) — **36 / 36**
+- [Supporting Definitions & Propositions (`PaperLean/checklists/supporting_checklist.md`)](./PaperLean/checklists/supporting_checklist.md) — **4 / 4**
 
 ### By Section
 
 | Section | Title | Status | Checklist |
 | --- | --- | :---: | --- |
-| `Basic` | Core Definitions & Foundations | 1 / 1 | [`checklist.md`](./PaperLean/Basic/checklist.md) |
-| `Sec01_NormalizationWindow` | Section 1 — Normalization Window & Even–Odd Cancellation | 11 / 11 | [`checklist.md`](./PaperLean/Sec01_NormalizationWindow/checklist.md) |
-| `Sec02_04_KernelLatticeCalibration` | Sections 2–4 — Kernel Construction, Exceptional Set & Lattice Calibration | 10 / 10 | [`checklist.md`](./PaperLean/Sec02_04_KernelLatticeCalibration/checklist.md) |
-| `Sec05_06_SpectralExplicitFormula` | Sections 5–6 — Spectral Transform & Explicit Formula | 13 / 13 | [`checklist.md`](./PaperLean/Sec05_06_SpectralExplicitFormula/checklist.md) |
-| `Sec07_09_ParityAndRHContradiction` | Sections 7–9 — Parity Separation, RH Contradiction & Main Equivalence | 9 / 9 | [`checklist.md`](./PaperLean/Sec07_09_ParityAndRHContradiction/checklist.md) |
-| `Sec10_14_ConeGeometryAndUniqueness` | Sections 10–14 — 3D Cone Geometry, Height Invariance & Uniqueness | 28 / 28 | [`checklist.md`](./PaperLean/Sec10_14_ConeGeometryAndUniqueness/checklist.md) |
-| `Sec15_19_CotangentAndChannels` | Sections 15–19 — Cotangent Kernel, Parameter Map & Working Channels | 5 / 5 | [`checklist.md`](./PaperLean/Sec15_19_CotangentAndChannels/checklist.md) |
-| `AppendixA_B_SymmetryLock` | Appendices A–B — Symmetry–Lock Deformation & Dependency Map | 18 / 18 | [`checklist.md`](./PaperLean/AppendixA_B_SymmetryLock/checklist.md) |
+| `Basic` | Core Definitions & Foundations | 1 / 1 | [`checklist.md`](./PaperLean/PaperLean/Basic/checklist.md) |
+| `Sec01_NormalizationWindow` | Section 1 — Normalization Window & Even–Odd Cancellation | 11 / 11 | [`checklist.md`](./PaperLean/PaperLean/Sec01_NormalizationWindow/checklist.md) |
+| `Sec02_04_KernelLatticeCalibration` | Sections 2–4 — Kernel Construction, Exceptional Set & Lattice Calibration | 10 / 10 | [`checklist.md`](./PaperLean/PaperLean/Sec02_04_KernelLatticeCalibration/checklist.md) |
+| `Sec05_06_SpectralExplicitFormula` | Sections 5–6 — Spectral Transform & Explicit Formula | 13 / 13 | [`checklist.md`](./PaperLean/PaperLean/Sec05_06_SpectralExplicitFormula/checklist.md) |
+| `Sec07_09_ParityAndRHContradiction` | Sections 7–9 — Parity Separation, RH Contradiction & Main Equivalence | 9 / 9 | [`checklist.md`](./PaperLean/PaperLean/Sec07_09_ParityAndRHContradiction/checklist.md) |
+| `Sec10_14_ConeGeometryAndUniqueness` | Sections 10–14 — 3D Cone Geometry, Height Invariance & Uniqueness | 28 / 28 | [`checklist.md`](./PaperLean/PaperLean/Sec10_14_ConeGeometryAndUniqueness/checklist.md) |
+| `Sec15_19_CotangentAndChannels` | Sections 15–19 — Cotangent Kernel, Parameter Map & Working Channels | 5 / 5 | [`checklist.md`](./PaperLean/PaperLean/Sec15_19_CotangentAndChannels/checklist.md) |
+| `AppendixA_B_SymmetryLock` | Appendices A–B — Symmetry–Lock Deformation & Dependency Map | 18 / 18 | [`checklist.md`](./PaperLean/PaperLean/AppendixA_B_SymmetryLock/checklist.md) |
 
 ## Sections 5–6 Documentation & Explicit Statement Fixes
 
-Detailed explanations of the conditional and structural theorems in `Sec05_06_SpectralExplicitFormula` live in [`PaperLean/Sec05_06_SpectralExplicitFormula/Sec05_06_Conditional_and_Structural_Theorems.md`](./PaperLean/Sec05_06_SpectralExplicitFormula/Sec05_06_Conditional_and_Structural_Theorems.md).
+Detailed explanations of the conditional and structural theorems in `Sec05_06_SpectralExplicitFormula` live in [`PaperLean/PaperLean/Sec05_06_SpectralExplicitFormula/Sec05_06_Conditional_and_Structural_Theorems.md`](./PaperLean/PaperLean/Sec05_06_SpectralExplicitFormula/Sec05_06_Conditional_and_Structural_Theorems.md).
 
 Two literal defects in the paper's wording were corrected explicitly in Lean:
 
@@ -80,7 +80,7 @@ Two literal defects in the paper's wording were corrected explicitly in Lean:
 
 ## Isolated Reference Proofs (`ZetaLeanBridge/`)
 
-[`ZetaLeanBridge/`](./ZetaLeanBridge/README.md) stores 9 zero-`sorry`, zero-`axiom` analytic reference files from `ZetaLean` (Jensen zero counts, Borel–Carathéodory / Landau $\zeta'/\zeta$ bounds, rectangle residues, explicit formula, and `PaperKernel.quotient_obstruction`). It is intentionally **not imported** by `PaperLean.lean` so the pinned `v4.14.0` build remains unaffected. See [`ZetaLeanBridge/checklist.md`](./ZetaLeanBridge/checklist.md) for the exact mapping.
+[`PaperLean/ZetaLeanBridge/`](./PaperLean/ZetaLeanBridge/README.md) stores 9 zero-`sorry`, zero-`axiom` analytic reference files from `ZetaLean` (Jensen zero counts, Borel–Carathéodory / Landau $\zeta'/\zeta$ bounds, rectangle residues, explicit formula, and `PaperKernel.quotient_obstruction`). It is intentionally **not imported** by `PaperLean.lean` so the pinned `v4.14.0` build remains unaffected. See [`PaperLean/ZetaLeanBridge/checklist.md`](./ZetaLeanBridge/checklist.md) for the exact mapping.
 
 ## Local Build & Verification
 
