@@ -69,4 +69,29 @@ theorem proposition01_odd_term_vanishes
   rw [hsum, hcos, Real.cos_neg, Real.sin_neg, hRa x] at h
   linarith
 
+/-- Infinite-series remainder decomposition matching Proposition 1 literally. -/
+noncomputable def remainderSeries
+    (α : ℕ → ℝ) (c₀ c₁ c₂ a : ℝ) (Ra : ℝ → ℝ) (x : ℝ) : ℝ :=
+  (∑' n : ℕ, α n * Real.cos (2 * (n : ℝ) * a * x)) +
+    c₀ + c₁ * Real.cos (a * x) + c₂ * Real.sin (a * x) + Ra x
+
+/-- Proposition 1 (Infinite-Series Evenness): If `c₂ = 0` and `R_a` is even, then
+`remainderSeries` is pointwise even under `x ↦ -x` (via `tsum_congr` and `Real.cos_neg`). -/
+theorem proposition01_series_even
+    (α : ℕ → ℝ) (c₀ c₁ c₂ a : ℝ) (Ra : ℝ → ℝ)
+    (hc₂ : c₂ = 0)
+    (hRa : ∀ x : ℝ, Ra (-x) = Ra x) (x : ℝ) :
+    remainderSeries α c₀ c₁ c₂ a Ra (-x) =
+      remainderSeries α c₀ c₁ c₂ a Ra x := by
+  unfold remainderSeries
+  have hsum : (∑' n : ℕ, α n * Real.cos (2 * (n : ℝ) * a * -x)) =
+      ∑' n : ℕ, α n * Real.cos (2 * (n : ℝ) * a * x) := by
+    apply tsum_congr
+    intro n
+    have : 2 * (n : ℝ) * a * -x = -(2 * (n : ℝ) * a * x) := by ring
+    rw [this, Real.cos_neg]
+  have hcos : a * -x = -(a * x) := by ring
+  rw [hsum, hc₂, hcos, Real.cos_neg, hRa x]
+  ring
+
 end PaperLean

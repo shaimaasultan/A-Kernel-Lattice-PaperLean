@@ -3,7 +3,7 @@
 **Paper**: *A Kernel–Lattice Criterion Equivalent to the Riemann Hypothesis*  
 **Author**: Shaimaa Said Soltan  
 **Target**: Lean 4 (`v4.14.0`) + Mathlib  
-**Progress**: 95 / 95 result files proved without `sorry` (+ core `Definitions.lean` proved).
+**Progress**: 95 / 95 result files proved without `sorry` (+ `Basic/Definitions.lean` and `Equivalence/ProductFormEquivalence.lean` — **97** proved modules imported in `PaperLean.lean`).
 
 ## Dependency Graph
 

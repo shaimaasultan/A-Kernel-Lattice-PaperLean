@@ -64,4 +64,26 @@ theorem lemma17_product_residue_at_zero
     field_simp [hne]
   exact Filter.Tendsto.congr' heq.symm (hcont.tendsto.mono_left nhdsWithin_le_nhds)
 
+/-- Lemma 17 (Generalized Residue-Product Form): For a simple zero `ρ` where
+`L(s) = (s - ρ)⁻¹ + g(s)` with `g` continuous at `ρ`, multiplying `Ahat(s) * L(s)` by
+`(s - ρ)` converges to `Ahat(ρ)` as `s → ρ` (the regular part `(s - ρ) * Ahat(s) * g(s)`
+vanishes in the limit). -/
+theorem lemma17_product_residue_with_regular
+    (Ahat g : ℂ → ℂ) (ρ : ℂ)
+    (hA : ContinuousAt Ahat ρ) (hg : ContinuousAt g ρ) :
+    Filter.Tendsto (fun s : ℂ => (s - ρ) * (Ahat s * ((s - ρ)⁻¹ + g s)))
+      (nhdsWithin ρ {ρ}ᶜ) (nhds (Ahat ρ)) := by
+  have heq : (fun s : ℂ => (s - ρ) * (Ahat s * ((s - ρ)⁻¹ + g s))) =ᶠ[nhdsWithin ρ {ρ}ᶜ]
+      fun s => Ahat s + (s - ρ) * (Ahat s * g s) := by
+    filter_upwards [self_mem_nhdsWithin] with s hs
+    have hne : s - ρ ≠ 0 := sub_ne_zero.mpr hs
+    field_simp [hne]
+  refine Filter.Tendsto.congr' heq.symm ?_
+  have hsub : Filter.Tendsto (fun s : ℂ => s - ρ) (nhdsWithin ρ {ρ}ᶜ) (nhds 0) := by
+    simpa using (tendsto_id.sub tendsto_const_nhds).mono_left nhdsWithin_le_nhds
+  have hreg : Filter.Tendsto (fun s : ℂ => (s - ρ) * (Ahat s * g s))
+      (nhdsWithin ρ {ρ}ᶜ) (nhds 0) := by
+    simpa using hsub.mul ((hA.mul hg).tendsto.mono_left nhdsWithin_le_nhds)
+  simpa using (hA.tendsto.mono_left nhdsWithin_le_nhds).add hreg
+
 end PaperLean
